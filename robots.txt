@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-Disallow: /assets/
-Sitemap: https://sugen20265-oss.github.io/razvoz-demo/sitemap.xml
+Disallow: /
